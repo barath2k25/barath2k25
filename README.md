@@ -8,7 +8,7 @@
 
 <img align="right" width="170" src="./assets/ironman.gif" alt="Iron Man" />
 
-### 👨‍💻 About Me :
+### 👨‍💻 About Me:
 
 - 🧑🏻‍💻 specialised in prompt engineering 
 - 💻 Full-stack developer
