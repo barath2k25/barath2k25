@@ -8,13 +8,13 @@
 
 <img align="right" width="170" src="./assets/ironman.gif" alt="Iron Man" />
 
-### 👨‍💻 About Me:
+### 👨‍💻 About Me :
 
 - 🧑🏻‍💻 specialised in prompt engineering 
 - 💻 Full-stack developer
-- ☕️ java backend specialist
+- ☕️ java backend specialist with springboot 
 - ⚙️ Microservices, testing and debugging
-- ☁️ Currently into cloud and DevOps 
+- ☁️ Currently into cloud and DevOps
 
 <br clear="right"/>
 
